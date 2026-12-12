@@ -1,0 +1,7 @@
+groq
+gradio
+pandas
+requests
+matplotlib
+transformers
+torch
